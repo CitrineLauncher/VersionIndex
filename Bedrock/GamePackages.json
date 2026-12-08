@@ -7,6 +7,14 @@
   },
   "Packages": [
     {
+      "Version": "1.26.70.3",
+      "BuildType": "Release",
+      "Platform": "WindowsGDK",
+      "Architecture": "x64",
+      "UpdateId": "1.26.7003.0.50af56ce-12f6-4fc8-8fd5-730437824145",
+      "Path": "14/0c7bfc27-de4f-4c3a-831a-89812039e306/7792d9ce-355a-493c-afbd-768f4a77c3b0/1.26.7003.0.ebc70836-53bf-4aff-83d8-55defcd95a99/Microsoft.MinecraftUWP_1.26.7003.0_x64__8wekyb3d8bbwe.msixvc"
+    },
+    {
       "Version": "1.27.0.20",
       "BuildType": "Preview",
       "Platform": "WindowsGDK",
