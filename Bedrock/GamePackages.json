@@ -7,6 +7,14 @@
   },
   "Packages": [
     {
+      "Version": "1.27.0.22",
+      "BuildType": "Preview",
+      "Platform": "WindowsGDK",
+      "Architecture": "x64",
+      "UpdateId": "1.27.22.0.1a6f118e-fe27-4571-b5c5-4a198f5e52fa",
+      "Path": "1/988520b2-e28f-42d3-97b6-02c74c996360/98bd2335-9b01-4e4c-bd05-ccc01614078b/1.27.22.0.986962b3-f1fd-430e-afd6-048d8953c6ed/Microsoft.MinecraftWindowsBeta_1.27.22.0_x64__8wekyb3d8bbwe.msixvc"
+    },
+    {
       "Version": "1.26.70.3",
       "BuildType": "Release",
       "Platform": "WindowsGDK",
